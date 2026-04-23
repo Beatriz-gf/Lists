@@ -1,0 +1,316 @@
+#LISTAS
+
+'''
+
+Para adicionar:
+
+append --> Inclui no final da lista
+isert --> insere no começo da lista
+
+
+para remover:
+
+del lanche [3]
+lanche.pop(3)
+lanche.remove(3)
+
+
+Para organizar:
+
+valores = [8, 2, 9, 4]
+valores.sort()                      --> ordem crescente
+valores.sorte(reverse = True)       --> ordem decrescente
+
+len(valores)                        -->  quantidade de valores / tamanho da lista
+
+
+Para mostrar:
+
+valores = []
+valores.append(1)
+valores.append(3)
+valores.append(8)
+
+for c, v in enumerate(valores):
+    print(f'Na posição {c} encontrei o valor {v}')
+print('cheguei ao final da lista'
+
+
+ou
+
+valores = list()
+for cont in range (0,5)
+    valores.appende(int(input('Digite um valor: ')))
+
+for c, v in enumerate(valores):
+    print(f'Na posição {c} encontrei o valor {v}')
+print('cheguei ao final da lista'
+
+
+PARA CRIAR RELAÇÕES E CÓPIAS
+a = [2,3,4,7]
+b=a [:]       --> aqui ele não cria uma ligação das listas, mas sim uma cópia
+b[2] =8
+
+print(f'Lista A: {a}')
+print(f'Lista B: {b}')
+
+a = [2,3,4,7]
+b=a [:]       #--> aqui ele não cria uma ligação das listas, mas sim uma cópia
+b[2] =8
+
+print(f'Lista A: {a}')
+print(f'Lista B: {b}')  #aqui ele vai mostrar uma lista igual a lista a, mas com o 8 na posição 2
+
+
+
+'''
+
+
+
+
+#DESAFIOS | LISTAS
+
+
+
+'''
+DESAFIO 078
+
+Faça um programa que leia 5 valores numéricos e guarde-os em uma lista.
+
+No final, mostre qual foi o maior e o menor valor digitado e as suas respectivas posições na lista.
+
+EX: 
+maior valor foi 9 na posicao 2 e 3
+menor foi o 2 na posicao 4 e 5
+
+'''
+
+'''
+
+valores = []
+for c in range (0,5):
+    valores.append(int(input('Digite um número: ')))
+print(f'os valores digitados foram {valores}')
+print(f'o maior valor foi o {max(valores)} e o menor valor digitado foi o {min(valores)}')
+
+'''
+
+
+
+
+
+
+
+
+
+
+
+
+'''
+DESAFIO 079
+
+Crie um programa onde o usuário possa digitar vários valores numéricos e cadastre-os em uma lista. 
+(Pergunte ao usuário se ele quer continuar. Caso responder não, pare o loop)
+Caso o número já exista lá dentro, ele não será adicionado. 
+No final, serão exibidos todos os valores únicos digitados, em ordem crescente.
+
+'''
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+'''
+DESAFIO 080
+
+Crie um programa onde o usuário possa digitar cinco valores numéricos 
+e cadastre-os em uma lista já na posição correta de inserção (sem usar o sort()).
+
+No final, mostre a lista ordenada na tela.
+
+'''
+
+# if n1 > n2 : insert, append, blablabla
+
+
+
+
+
+
+
+
+
+
+'''
+DESAFIO 081
+
+Crie um programa que vai ler vários números e colocar em uma lista.
+
+Depois disso, mostre:
+
+A) Quantos números foram digitados.
+
+B) A lista de valores, ordenada de forma decrescente. #lista_ajustada
+
+C) Se o valor 5 foi digitado e está ou não na lista. 
+'''
+
+'''
+lista = []
+
+while True:
+    lista.append(int(input('Digite um número: ')))
+    continuar = str(input('Deseja continuar? [S/N] ')).lower()
+
+    if continuar == 'n':
+        break
+
+lista_ajustada = sorted(lista)
+
+
+print(f'O usuário digitou os valores: {lista}')
+print(f'Portanto, a lista possui {len(lista)} itens')
+print(f'Lista em ordem crescente é a seguinte: {lista_ajustada}')
+
+if 5 in lista:
+    print(f'O valor 5 foi digitado na lista')
+
+else:
+    print(f'O valor 5 não foi digitado na lista')
+    
+'''
+
+
+
+
+
+
+
+
+
+
+
+'''
+DESAFIO 082
+
+Crie um programa que vai ler vários números e colocar em uma lista.
+
+Depois disso, crie duas listas extras que vão conter apenas os valores pares e os valores ímpares digitados, respectivamente.
+
+Ao final, mostre o conteúdo das três listas geradas.
+'''
+
+
+'''
+lista = []
+pares = []
+impares = []
+
+while True:
+    item = int(input("Digite um número: "))
+    lista.append(item)
+    continuar = str(input('Deseja continuar? [S/N] '))
+
+    if item % 2 == 0:
+        pares.append(item)
+
+    else:
+        impares.append(item)
+
+    if continuar == 'n':
+        break
+
+print(lista)
+print(f'Os números pares são: {pares}')
+print(f'os números ímpares são: {impares}')
+'''
+
+
+
+
+
+
+
+
+
+'''
+DESAFIO 83 - Mais desafiador :D 
+
+Crie um programa no qual o usuário digite uma expressão qualquer que use parenteses.
+Seu aplicativo deverá analisar se a expressão passada está com os parenteses abertos e fechados na ordem correta'''
+
+#se o usuário fizer algo como ( a+b) * (c-d( indicar erro
+
+
+exp = input('Digite sua expressão para validá-la: ')
+
+if '(' in exp or ')' in exp:
+    if exp.count('(') != exp.count(')'):
+        print('Expressão inválida :C ')
+
+    else:
+        print('Expressão Válida :D ')
+
+
+
+
+
+
+
+
+# Resolução Profº Guanabara:
+
+
+
+
+
+exp = input('Digite sua expressão para validá-la: ')
+pilha = []
+
+for simbolo in exp:                     #percorre cada caractere da expressão, procurando os parenteses
+
+
+
+        #PARENTESES ABRINDO (
+
+    if simbolo == '(':
+
+        pilha.append(')')               #se tem parenteses abrindo, precisa apendar um parenteses fechando
+
+
+
+
+        #PARENTESES FECHANDO )
+
+    elif simbolo == ')':
+        if len(pilha) > 0:              #se já tem algum fechando, dá um pop nesse último
+            pilha.pop()
+        else:
+            pilha.append(')')           #se não tiver um fechando, tem que adicionar no final
+            break
+
+
+if len(pilha)  ==0:
+    print('Sua expressão é válida! :D ')
+else:
+    print('Sua expressão está inválida :C')
+
+
+
+
+
